@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.cache/
+cache/
+*.feather
+*.parquet
+.DS_Store
+*.pkl
+vol_model_*
+*.csv
+vectorbt/heatmaps/*
